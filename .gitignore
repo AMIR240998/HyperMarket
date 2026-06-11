@@ -1,0 +1,13 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/HyperBLL/.vs
+/HyperBLL/obj
+/HyperDAL/.vs
+/HyperDAL/obj/Debug
+/HyperMarket/.vs
+/HyperMarket/obj/Debug
+/HyperShare/.vs
+/HyperShare/obj
